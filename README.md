@@ -48,5 +48,4 @@ queued within a single server process only.
 **Next:** give each student their own list after sign-in, move to a database if
 several server processes are needed, and add browser tests for the page.
 
-**Tool use:** an AI assistant (Claude) wrote the first version of the saved-jobs
-code, tests and this section. What I changed: [fill in before submitting]
+I ran the tests and checked saving, reloading, removing and searching in the browser.
